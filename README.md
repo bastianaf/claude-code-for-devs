@@ -511,23 +511,9 @@ flowchart LR
     style P fill:#e0e7ff,stroke:#4338ca
     style B fill:#d1fae5,stroke:#059669
 ```
-
-### Marketplace de plugins en Meli
-
-MercadoLibre mantiene un marketplace interno de plugins de Claude Code donde los equipos publican y comparten herramientas propias:
-
-| Marketplace | Descripción |
-|-------------|-------------|
-| [fury_meli-claude-marketplace](https://github.com/melisource/fury_meli-claude-marketplace) | Marketplace principal de Meli — plugins generales para equipos de desarrollo |
-| [fury_cx-plugins-marketplace](https://github.com/melisource/fury_cx-plugins-marketplace) | Fork del equipo CX-IT — plugins orientados a Customer Experience |
-| [fury_crm-fe-core-claude-marketplace](https://github.com/melisource/fury_crm-fe-core-claude-marketplace) | Fork del equipo CRM Frontend Core — plugins especializados para ese contexto |
-
-> [!tip] Empieza por el marketplace de tu equipo
-> Si trabajas en CX o CRM, el fork de tu equipo probablemente ya tiene plugins adaptados a sus flujos y convenciones. El marketplace principal tiene los plugins transversales compartidos por toda la organización.
-
 ---
 
-## 11. Recursos para seguir aprendiendo
+## 10. Recursos para seguir aprendiendo
 
 - [Documentación oficial de Claude Code](https://docs.anthropic.com/claude-code)
 - [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook) — ejemplos prácticos con la API
